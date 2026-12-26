@@ -216,4 +216,4 @@ Potential next steps include:
 
 ## License
 
-No license file is currently included in this repository. Until a license is added, the project remains subject to the default copyright rules. Please contact the repository owner before reusing or distributing the code.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
